@@ -5,7 +5,7 @@ My solutions to LeetCode problems.
 <!-- stats:start -->
 | Easy | Medium | Hard | Total |
 |:---:|:---:|:---:|:---:|
-| 5 | 0 | 0 | 5 |
+| 5 | 0 | 1 | 6 |
 <!-- stats:end -->
 
 ## Problems
@@ -13,6 +13,7 @@ My solutions to LeetCode problems.
 <!-- problems:start -->
 | # | Title | Difficulty | Topics | Solution |
 |---|---|---|---|---|
+| 0004 | [Median of Two Sorted Arrays](https://leetcode.com/problems/median-of-two-sorted-arrays/) | Hard | Array, Binary Search, Divide and Conquer | [Python](Hard/0004-median-of-two-sorted-arrays/solution.py) |
 | 0258 | [Add Digits](https://leetcode.com/problems/add-digits/) | Easy | Math, Simulation, Number Theory | [Python](Easy/0258-add-digits/solution.py) |
 | 0263 | [Ugly Number](https://leetcode.com/problems/ugly-number/) | Easy | Math | [Python](Easy/0263-ugly-number/solution.py) |
 | 1281 | [Subtract the Product and Sum of Digits of an Integer](https://leetcode.com/problems/subtract-the-product-and-sum-of-digits-of-an-integer/) | Easy | Math | [Python](Easy/1281-subtract-the-product-and-sum-of-digits-of-an-integer/solution.py) |
