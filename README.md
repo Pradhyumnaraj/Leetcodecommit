@@ -5,7 +5,7 @@ My solutions to LeetCode problems.
 <!-- stats:start -->
 | Easy | Medium | Hard | Total |
 |:---:|:---:|:---:|:---:|
-| 7 | 5 | 2 | 14 |
+| 7 | 5 | 3 | 15 |
 <!-- stats:end -->
 
 ## Problems
@@ -21,6 +21,7 @@ My solutions to LeetCode problems.
 | 0013 | [Roman to Integer](https://leetcode.com/problems/roman-to-integer/) | Easy | Hash Table, Math, String | [Python](Easy/0013-roman-to-integer/solution.py) |
 | 0014 | [Longest Common Prefix](https://leetcode.com/problems/longest-common-prefix/) | Easy | Array, String, Trie | [Python](Easy/0014-longest-common-prefix/solution.py) |
 | 0016 | [3Sum Closest](https://leetcode.com/problems/3sum-closest/) | Medium | Array, Two Pointers, Sorting | [Python](Medium/0016-3sum-closest/solution.py) |
+| 0023 | [Merge k Sorted Lists](https://leetcode.com/problems/merge-k-sorted-lists/) | Hard | Linked List, Divide and Conquer, Heap (Priority Queue), Merge Sort, Tournament Sort | [Python](Hard/0023-merge-k-sorted-lists/solution.py) |
 | 0258 | [Add Digits](https://leetcode.com/problems/add-digits/) | Easy | Math, Simulation, Number Theory | [Python](Easy/0258-add-digits/solution.py) |
 | 0263 | [Ugly Number](https://leetcode.com/problems/ugly-number/) | Easy | Math | [Python](Easy/0263-ugly-number/solution.py) |
 | 1281 | [Subtract the Product and Sum of Digits of an Integer](https://leetcode.com/problems/subtract-the-product-and-sum-of-digits-of-an-integer/) | Easy | Math | [Python](Easy/1281-subtract-the-product-and-sum-of-digits-of-an-integer/solution.py) |
