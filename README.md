@@ -5,7 +5,7 @@ My solutions to LeetCode problems.
 <!-- stats:start -->
 | Easy | Medium | Hard | Total |
 |:---:|:---:|:---:|:---:|
-| 7 | 7 | 4 | 18 |
+| 7 | 8 | 4 | 19 |
 <!-- stats:end -->
 
 ## Problems
@@ -22,6 +22,7 @@ My solutions to LeetCode problems.
 | 0014 | [Longest Common Prefix](https://leetcode.com/problems/longest-common-prefix/) | Easy | Array, String, Trie | [Python](Easy/0014-longest-common-prefix/solution.py) |
 | 0016 | [3Sum Closest](https://leetcode.com/problems/3sum-closest/) | Medium | Array, Two Pointers, Sorting | [Python](Medium/0016-3sum-closest/solution.py) |
 | 0017 | [Letter Combinations of a Phone Number](https://leetcode.com/problems/letter-combinations-of-a-phone-number/) | Medium | Hash Table, String, Backtracking | [Python](Medium/0017-letter-combinations-of-a-phone-number/solution.py) |
+| 0018 | [4Sum](https://leetcode.com/problems/4sum/) | Medium | Array, Two Pointers, Sorting | [Python](Medium/0018-4sum/solution.py) |
 | 0023 | [Merge k Sorted Lists](https://leetcode.com/problems/merge-k-sorted-lists/) | Hard | Linked List, Divide and Conquer, Heap (Priority Queue), Merge Sort, Tournament Sort | [Python](Hard/0023-merge-k-sorted-lists/solution.py) |
 | 0024 | [Swap Nodes in Pairs](https://leetcode.com/problems/swap-nodes-in-pairs/) | Medium | Linked List, Recursion | [Python](Medium/0024-swap-nodes-in-pairs/solution.py) |
 | 0025 | [Reverse Nodes in k-Group](https://leetcode.com/problems/reverse-nodes-in-k-group/) | Hard | Linked List, Recursion | [Python](Hard/0025-reverse-nodes-in-k-group/solution.py) |
